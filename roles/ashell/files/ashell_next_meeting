@@ -66,11 +66,19 @@ def next_event() -> Dict[str, str] | None:
         ),
     )
     current_time = get_current_time()
+
+    def addTolerance(start_time):
+        base = datetime.datetime(
+            2000, 1, 1, hour=start_time.hour, minute=start_time.minute
+        )
+        new_time = base + datetime.timedelta(minutes=3)
+        return new_time.time()
+
     try:
         return next(
             e
             for e in meetings
-            if current_time < datetime.time.fromisoformat(e["end-time"])
+            if current_time < addTolerance(datetime.time.fromisoformat(e["start-time"]))
         )
     except StopIteration:
         return None

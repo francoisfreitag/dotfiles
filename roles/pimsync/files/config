@@ -11,10 +11,10 @@ storage nextcloud_remote {
 	type caldav
 	url https://nextcloud.franek.fr/remote.php/caldav/
 	username {
-		cmd secret-tool lookup name vdirsyncer.username
+		cmd secret-tool lookup name pimsync.username
 	}
 	password {
-		cmd secret-tool lookup name vdirsyncer.password
+		cmd secret-tool lookup name pimsync.password
 	}
 }
 
@@ -34,10 +34,10 @@ storage inclusion_remote {
 	type caldav
 	url https://messagerie.numerique.gouv.fr/dav/caldav/Y2FsOi8vMC8zMTcy
 	username {
-		cmd secret-tool lookup name vdirsyncer.inclusion.username
+		cmd secret-tool lookup name pimsync.inclusion.username
 	}
 	password {
-		cmd secret-tool lookup name vdirsyncer.inclusion.password
+		cmd secret-tool lookup name pimsync.inclusion.password
 	}
 }
 

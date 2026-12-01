@@ -30,7 +30,7 @@ def next_event() -> Dict[str, str] | None:
             "khal",
             "list",
             "today",
-            "tomorrow",
+            "today",
             "--json",
             "title",
             "--json",

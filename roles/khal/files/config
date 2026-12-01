@@ -6,5 +6,8 @@ type = discover
 [[work]]
 path = ~/.local/share/pimsync/calendars/inclusion.gouv.fr/Y2FsOi8vMC8zMTcy/
 
+[[work-pdi]]
+path = ~/.local/share/pimsync/calendars/inclusion.gouv.fr/Y2FsOi8vMC8zODU2/
+
 [locale]
 timeformat = %H:%M

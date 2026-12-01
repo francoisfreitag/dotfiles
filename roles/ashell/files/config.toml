@@ -27,9 +27,6 @@ icons.'STARTED' = "󰻗"
 icons.'UPCOMING' = "󱙭"
 icons.'EMPTY' = ""
 
-[window_title]
-truncate_title_after_length = 120
-
 [appearance]
 font_name = "FiraCode Nerd Font"
 scale_factor = 1.0

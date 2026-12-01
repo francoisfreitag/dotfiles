@@ -14,7 +14,7 @@ x-scheme-handler/chrome=firefox-developer-edition.desktop;
 x-scheme-handler/http=firefox-developer-edition.desktop;
 x-scheme-handler/https=firefox-developer-edition.desktop;
 [Default Applications]
-application/pdf=org.pwmt.zathura.desktop;
+application/pdf=org.gnome.Papers.desktop;
 application/x-extension-htm=firefox-developer-edition.desktop;
 application/x-extension-html=firefox-developer-edition.desktop;
 application/x-extension-shtml=firefox-developer-edition.desktop;

@@ -18,7 +18,7 @@ command = "~/.local/bin/ashell-next-meeting action"
 listen_cmd = """
 while true; do
 	~/.local/bin/ashell-next-meeting monitor
-	sleep 300
+	sleep 60
 done
 """
 icon = ""

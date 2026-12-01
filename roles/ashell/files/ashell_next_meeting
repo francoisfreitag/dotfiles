@@ -24,6 +24,10 @@ def get_current_time():
     return now.time()
 
 
+def meeting_url(url) -> bool:
+    return url.startswith("https://visio.numerique.gouv.fr")
+
+
 def next_event() -> Dict[str, str] | None:
     events_json = subprocess.run(
         [
@@ -98,7 +102,7 @@ def main(mode):
         event = next_event()
         if event:
             url = event["location"]
-            if url.startswith("https://visio.numerique.gouv.fr"):
+            if meeting_url(url):
                 subprocess.run(["xdg-open", url], check=True)
 
 

@@ -62,7 +62,7 @@ def next_event() -> Dict[str, str] | None:
         key=lambda evt: (
             evt["start-time"],
             evt["end-time"],
-            evt["location"] is not None,
+            meeting_url(evt["location"]),
         ),
     )
     current_time = get_current_time()
